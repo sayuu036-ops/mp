@@ -1,2 +1,2 @@
 # mp
-macbook
+macbook pro

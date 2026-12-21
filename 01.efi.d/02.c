@@ -19,6 +19,30 @@ typedef uint16_t	CHAR16;
 
 typedef bool		BOOLEAN;
 
+/*
+===============================================
+int add(int a, int b) { return a + b; }
+int sub(int a, int b) { return a - b; }
+
+int (*calc)(int, int);
+
+calc = add;
+calc(1, 2); // 1 + 2
+calc = sub;
+calc(1, 2); // 1 - 2
+===============================================
+int add(int a, int b) { return a + b; }
+int sub(int a, int b) { return a - b; }
+
+typedef int (*CalcFunc)(int, int);
+CalcFunc calc;
+
+calc = add;
+calc(1, 2); // 1 + 2
+calc = sub;
+calc(1, 2); // 1 - 2
+===============================================
+*/
 #define IN
 
 typedef
